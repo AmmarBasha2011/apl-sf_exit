@@ -1,20 +1,20 @@
 {
-  "name": "sf_exit",
-  "package": "sf-exit",
-  "version": "1.0.0",
-  "title": "مكتبة sf_exit — مكتبة sf_exit للغة APL للغة APL",
-  "description": "مكتبة sf_exit للغة APL. كلمات عربية للغة APL تلف حزمة sf_exit.",
-  "entry": "sf_exit_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "sf-exit"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "sf_exit"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-sf_exit"
+ "name": "sf_exit",
+ "package": "sf-exit",
+ "version": "1.0.0",
+ "title": "مكتبة sf_exit للغة APL",
+ "description": "مكتبة sf_exit للغة APL. كلمات عربية للغة APL تلف حزمة sf_exit.",
+ "entry": "sf_exit_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "sf-exit"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "sf_exit"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-sf_exit"
 }
